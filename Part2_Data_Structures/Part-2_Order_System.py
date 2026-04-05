@@ -47,6 +47,7 @@ sales_log = {
 }
 
                                     #Task 1 — Explore the Menu
+print("\n Task-1: Explore the menu")
 
 print("\n==========MENU==========")
 categories= ["Starters", "Mains", "Desserts"] #Grouping the menu in terms of category
@@ -100,6 +101,7 @@ for item in menu:
 
 
                                     #Task-2:Cart Operations
+print('\n Task-2: Cart Operations')
 cart = []
 
 #Defining function add_item to add the items in the cart 
@@ -196,6 +198,7 @@ print("Total Payable:", round(total, 2))
 print("====================================")
 
                                         #Task:3- Inventory tracker with deepcopy
+print('\n Inventory tracker with deepcopy')
 
 import copy
 
@@ -245,6 +248,7 @@ print("Backup Inventory :", inventory_backup["Paneer Tikka"])
 
 
                                         # TASK 4 — SALES ANALYSIS
+print('\n Task-4: Sales analysis')
 
 print("\n---------- SALES ANALYSIS ----------")
 
